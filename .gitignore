@@ -1,0 +1,91 @@
+# Visual Studio 2022
+.vs/
+*.suo
+*.user
+*.vcxproj.user
+*.db
+
+# Build output
+build/
+out/
+Debug/
+Release/
+
+# CMake
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+install_manifest.txt
+
+# Third-party libraries (optional, adjust based on needs)
+third_party/glfw-3.4/docs/
+third_party/glfw-3.4/build/
+third_party/glfw-3.4.bin.WIN64/
+third_party/imgui/.github/
+third_party/imgui/docs/
+third_party/imgui/examples/
+third_party/imgui/misc/fonts/
+third_party/jsbsim-master/admin/
+third_party/jsbsim-master/aircraft/
+third_party/jsbsim-master/data_output/
+third_party/jsbsim-master/data_plot/
+third_party/jsbsim-master/doc/
+third_party/jsbsim-master/engine/
+third_party/jsbsim-master/julia/
+third_party/jsbsim-master/matlab/
+third_party/jsbsim-master/python/
+third_party/jsbsim-master/scripts/
+third_party/jsbsim-master/systems/
+third_party/jsbsim-master/tests/
+
+# IDE
+.idea/
+.vscode/
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Logs
+*.log
+
+# Executables
+*.exe
+*.exe*
+*.dll
+*.so
+*.dylib
+
+# Object files
+*.obj
+*.o
+*.ko
+*.elf
+
+# Linker output
+*.ilk
+*.map
+*.exp
+
+# Precompiled headers
+*.gch
+*.pch
+
+# Compiled dynamic libraries
+*.so
+*.dylib
+*.dll
+
+# Fortran module files
+*.mod
+*.smod
+
+# Misc
+*.swp
+*.swo
+*~
+
+# Environment variables
+.env
+.env.local
+.env.*.local
