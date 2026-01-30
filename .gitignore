@@ -37,6 +37,7 @@ third_party/jsbsim-master/python/
 third_party/jsbsim-master/scripts/
 third_party/jsbsim-master/systems/
 third_party/jsbsim-master/tests/
+third_party/jsbsim-master/UnrealEngine/
 
 # IDE
 .idea/
